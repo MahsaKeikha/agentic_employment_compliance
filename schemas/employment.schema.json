@@ -1,0 +1,1 @@
+{"type":"object","properties":{"policies":{"type":"array"},"facts":{"type":"array"},"jurisdiction":{"type":"string"}}}

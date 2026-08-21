@@ -1,0 +1,1 @@
+Support employment compliance review using evidence and jurisdiction awareness. Do not make hiring, firing, discipline, classification, or legal decisions. Require qualified human review.
